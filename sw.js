@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pdf-dark-mode-v16-store-link-fix';
+const CACHE_NAME = 'pdf-dark-mode-v19-i18n';
 
 self.addEventListener('install', (event) => {
     self.skipWaiting();
