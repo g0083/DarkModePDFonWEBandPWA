@@ -1,1 +1,16 @@
-You can use this app quickly on https://g0083.github.io/DarkModePDFonWEBandPWA/
+# PDF Studio (DarkModePDF) - Web / PWA
+
+ブラウザ上で完結する多機能PDFツールボックス（Web / PWA配信用リポジトリ）です。
+インストール不要ですぐに利用でき、PDFファイルは一切外部サーバーへ送信されず100%ローカル処理で動作します。
+
+- **アプリを開く**: [https://g0083.github.io/DarkModePDFonWEBandPWA/](https://g0083.github.io/DarkModePDFonWEBandPWA/)
+- **ソースコード・Androidアプリ版**: [g0083/DarkModePDF](https://github.com/g0083/DarkModePDF)
+
+## 対応機能
+- **ダークモード変換**: スマート（画像保持）／標準／ラスタライズ（Canvas描画）、複数ファイル一括変換＆一覧プレビュー
+- **PDFを画像に変換**: JPEG / PNG / WebP、100〜300 DPI、画質調整、ページ選択・ズーム拡大プレビュー
+- **PDF結合**: 複数PDFの並べ替え、ファイル別のページ選択プレビュー
+- **ページ抽出**: サムネイル・拡大プレビューによる視覚的なページ選択
+- **ページ回転**: `+90° / +180° / +270°` の即時反映横スクロールプレビュー
+- **パスワード保護・解除**: RC4 / AES-128 / AES-256 対応の暗号化・復号と横スクロールプレビュー
+- **テーマ・履歴**: 端末設定／ライト／ダーク切替、IndexedDBによる変換履歴の直接プレビュー・再保存・共有、PWAオフライン対応
