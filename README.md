@@ -1,7 +1,7 @@
 # PDF Studio (DarkModePDF) - Web / PWA
 
-ブラウザ上で完結する多機能PDFツールボックス（Web / PWA配信用リポジトリ）です。
-インストール不要ですぐに利用でき、PDFファイルは一切外部サーバーへ送信されず100%ローカル処理で動作します。
+**PDFファイル自体をダークモード化して書き出せる**、ブラウザ完結の多機能PDFツールボックス（Web / PWA配信用リポジトリ）です。
+ダークモードで閲覧するだけのビューアとは異なり、PDF本体を変換・出力できるため、変換したPDFを **任意のノートアプリ** にそのまま取り込んでダークモードで書き込み・学習できます。すべての処理はブラウザ内で完結し、ファイルは外部サーバーへ送信されません。
 
 - **アプリを開く**: [https://g0083.github.io/DarkModePDFonWEBandPWA/](https://g0083.github.io/DarkModePDFonWEBandPWA/)
 - **ソースコード・Androidアプリ版**: [g0083/DarkModePDF](https://github.com/g0083/DarkModePDF)
