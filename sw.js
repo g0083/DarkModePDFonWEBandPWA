@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pdf-dark-mode-v28-phase2-polish';
+const CACHE_NAME = 'pdf-dark-mode-v29-imagecompress';
 
 self.addEventListener('install', (event) => {
     self.skipWaiting();
